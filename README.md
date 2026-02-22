@@ -19,7 +19,7 @@ Type systems, semantics, parsing, and compiler design.
 ### Advanced
 - [Advanced Topics in Types and Programming Languages](https://www.cis.upenn.edu/~bcpierce/attapl/) - Pierce (editor). Substructural types, dependent types, effect systems.
 - [The Implementation of Functional Programming Languages](https://www.microsoft.com/en-us/research/publication/the-implementation-of-functional-programming-languages/) - Simon Peyton Jones. Free online.
-- [Purely Functional Data Structures](https://www.amazon.com/Purely-Functional-Data-Structures-Okasaki/dp/0521663504) - Chris Okasaki.
+- [Purely Functional Data Structures](https://www.amazon.com/Purely-Functional-Data-Structures-Okasaki/dp/0521663504) - Chris Okasaki. Persistent queues, heaps, and trees with efficient amortized bounds using lazy evaluation.
 
 ## Papers
 
@@ -48,7 +48,8 @@ Type systems, semantics, parsing, and compiler design.
 - [Brown CS 173: Programming Languages](https://cs.brown.edu/courses/csci1730/) - Shriram Krishnamurthi.
 - [Cambridge Part II: Types](https://www.cl.cam.ac.uk/teaching/2324/Types/) - Neel Krishnaswami.
 - [Cornell CS 6120: Advanced Compilers](https://www.cs.cornell.edu/courses/cs6120/) - Adrian Sampson. With great blog posts.
-- [Oregon PL Summer School](https://www.cs.uoregon.edu/research/summerschool/) - Yearly lectures, videos available.
+- [Oregon PL Summer School](https://www.cs.uoregon.edu/research/summerschool/) - Yearly lectures, videos available. World experts on type theory, category theory, and PL semantics.
+- [Philip Wadler: Propositions as Types (Strange Loop)](https://www.youtube.com/watch?v=IOiZatlZtGU) - Masterful talk on the Curry-Howard correspondence connecting logic, type theory, and computation.
 
 ## Practical
 
